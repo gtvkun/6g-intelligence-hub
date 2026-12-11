@@ -55,8 +55,6 @@ O NotebookLM foi utilizado como ambiente para construção do segundo cérebro, 
 
 **Acesso ao notebook:** [https://notebook.google.com/notebook/e3b41a50-c98e-4976-a4ab-72ec0a3523a8]
 
-> O acesso ao notebook depende das permissões de compartilhamento configuradas pelo proprietário.
-
 ## Configuração do especialista
 
 O assistente foi orientado a atuar como um pesquisador especializado em Engenharia de Telecomunicações, com foco em tecnologias 6G e profundidade acadêmica de nível de mestrado.
